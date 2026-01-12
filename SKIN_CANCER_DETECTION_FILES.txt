@@ -1,0 +1,266 @@
+================================================================================
+SKIN CANCER DETECTION WEB APPLICATION - COMPLETE FILE MANIFEST
+================================================================================
+
+Project Name: Skin Cancer Detection Web Application
+Version: 1.0
+Date: 2026
+Status: Production Ready
+
+================================================================================
+CORE APPLICATION FILES
+================================================================================
+
+1. app.py
+   - Main Flask backend server
+   - Handles image upload, preprocessing, and model inference
+   - API endpoints: /, /predict, /health
+   - Model loading and prediction logic
+   - File size: ~6 KB
+
+2. requirements.txt
+   - Python dependency specifications
+   - Includes: Flask, TensorFlow, OpenCV, NumPy, Flask-CORS, Werkzeug
+   - Version requirements specified
+
+3. README.md
+   - Complete project documentation
+   - Installation instructions
+   - Usage guide
+   - API documentation
+   - Troubleshooting guide
+
+4. PROJECT_SUMMARY.md
+   - Project overview and technical summary
+   - Quick start guide
+   - Model information
+   - API endpoints reference
+
+================================================================================
+FRONTEND FILES
+================================================================================
+
+5. templates/index.html
+   - Main HTML interface
+   - Professional medical-themed design
+   - Image upload section
+   - Results display area
+   - Educational disclaimer
+   - Responsive layout
+
+6. static/style.css
+   - Professional CSS styling
+   - Medical theme with gradient colors
+   - Responsive design for mobile/desktop
+   - Animation effects
+   - Modern UI components
+
+7. static/script.js
+   - Frontend JavaScript logic
+   - Image upload handling
+   - Drag & drop functionality
+   - API communication
+   - Results display and visualization
+   - Error handling
+
+================================================================================
+TESTING AND UTILITY FILES
+================================================================================
+
+8. test_model_load.py
+   - Model loading verification script
+   - Tests TensorFlow/Keras installation
+   - Verifies model file accessibility
+   - Displays model architecture information
+   - Comprehensive error diagnostics
+
+9. start_server.bat
+   - Windows batch script to start server
+   - Automatic dependency check
+   - Easy server startup
+
+10. start_server.sh
+    - Linux/Mac shell script to start server
+    - Automatic dependency check
+    - Easy server startup
+
+================================================================================
+CONFIGURATION FILES
+================================================================================
+
+11. .gitignore
+    - Git version control ignore patterns
+    - Excludes: __pycache__, *.pyc, uploads/, *.h5, etc.
+
+12. SKIN_CANCER_DETECTION_FILES.txt
+    - This file - complete project file manifest
+
+================================================================================
+DIRECTORIES
+================================================================================
+
+13. templates/
+    - Contains HTML templates (index.html)
+
+14. static/
+    - Contains CSS (style.css) and JavaScript (script.js) files
+
+15. uploads/
+    - Temporary directory for uploaded images (auto-created)
+    - Files are automatically deleted after processing
+
+16. __pycache__/
+    - Python bytecode cache (auto-generated, excluded from version control)
+
+================================================================================
+EXTERNAL DEPENDENCIES
+================================================================================
+
+Model File (Required but not included in repository):
+- skin_cancer_mobilenetv2.h5 (or skin_cancer_mobilenetv2 (1).h5)
+- Location: C:\Users\mani8\Downloads\
+- Size: ~25.76 MB
+- Architecture: MobileNetV2
+- Input: 224x224x3 RGB images
+- Output: 3 classes (Benign, Malignant, Normal)
+
+================================================================================
+PYTHON PACKAGES REQUIRED
+================================================================================
+
+- flask>=2.3.0
+- flask-cors>=4.0.0
+- tensorflow>=2.13.0
+- numpy>=1.24.0
+- opencv-python>=4.8.0
+- Werkzeug>=2.3.0
+
+================================================================================
+SYSTEM REQUIREMENTS
+================================================================================
+
+- Python 3.8 or higher
+- Windows 10/11, Linux, or macOS
+- Minimum 2GB RAM (4GB+ recommended)
+- Internet connection for initial package installation
+- Web browser (Chrome, Firefox, Edge, Safari)
+
+================================================================================
+INSTALLATION STEPS
+================================================================================
+
+1. Install Python dependencies:
+   pip install -r requirements.txt
+
+2. Ensure model file is accessible at configured path
+
+3. Start the server:
+   python app.py
+   OR
+   start_server.bat (Windows)
+   OR
+   ./start_server.sh (Linux/Mac)
+
+4. Access application:
+   http://localhost:5000
+
+================================================================================
+PROJECT STRUCTURE
+================================================================================
+
+Skin_cancer_website/
+│
+├── app.py                          [BACKEND SERVER]
+├── requirements.txt                [DEPENDENCIES]
+├── README.md                       [DOCUMENTATION]
+├── PROJECT_SUMMARY.md              [PROJECT OVERVIEW]
+├── SKIN_CANCER_DETECTION_FILES.txt [THIS FILE]
+├── test_model_load.py              [TESTING SCRIPT]
+├── start_server.bat                [WINDOWS STARTUP]
+├── start_server.sh                 [LINUX/MAC STARTUP]
+├── .gitignore                      [VERSION CONTROL]
+│
+├── templates/
+│   └── index.html                  [FRONTEND HTML]
+│
+├── static/
+│   ├── style.css                   [FRONTEND STYLING]
+│   └── script.js                   [FRONTEND LOGIC]
+│
+└── uploads/                        [TEMPORARY FILES]
+
+================================================================================
+FUNCTIONALITY OVERVIEW
+================================================================================
+
+BACKEND (app.py):
+- Flask web server
+- Image upload handling
+- Image preprocessing (resize, normalize, RGB conversion)
+- TensorFlow model inference
+- JSON API responses
+- Error handling and validation
+
+FRONTEND (HTML/CSS/JS):
+- Professional medical-themed UI
+- Drag & drop image upload
+- Image preview functionality
+- Real-time prediction results
+- Confidence score visualization
+- Probability distribution display
+- Educational disclaimer
+- Responsive design
+
+API ENDPOINTS:
+- GET  /         → Main web interface
+- POST /predict  → Image analysis endpoint
+- GET  /health   → Server health check
+
+================================================================================
+NOTES FOR ACADEMIC SUBMISSION
+================================================================================
+
+This project is suitable for:
+✓ Final-year engineering project submissions
+✓ Academic demonstrations and presentations
+✓ Viva presentations
+✓ Research and educational purposes
+
+Key Features:
+✓ Professional client-server architecture
+✓ Clean separation of frontend and backend
+✓ Comprehensive error handling
+✓ Well-documented code
+✓ Production-ready implementation
+
+================================================================================
+IMPORTANT DISCLAIMER
+================================================================================
+
+⚠️  This application is for EDUCATIONAL and ACADEMIC PURPOSES ONLY.
+
+- NOT a substitute for professional medical diagnosis
+- Results should NOT be used for medical decisions
+- Always consult qualified healthcare professionals
+- Intended for research and educational demonstration only
+
+================================================================================
+FILE COUNT SUMMARY
+================================================================================
+
+Python Files:       2 (app.py, test_model_load.py)
+HTML Files:         1 (templates/index.html)
+CSS Files:          1 (static/style.css)
+JavaScript Files:   1 (static/script.js)
+Documentation:      3 (README.md, PROJECT_SUMMARY.md, SKIN_CANCER_DETECTION_FILES.txt)
+Configuration:      2 (.gitignore, requirements.txt)
+Startup Scripts:    2 (start_server.bat, start_server.sh)
+Total Core Files:   12
+
+================================================================================
+END OF FILE MANIFEST
+================================================================================
+
+For detailed usage instructions, see README.md
+For technical overview, see PROJECT_SUMMARY.md
+
